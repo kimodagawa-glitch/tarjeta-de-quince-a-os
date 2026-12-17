@@ -1,0 +1,28 @@
+# Invitación digital – Mis XV Años
+
+Proyecto responsive en HTML, CSS y JavaScript. La imagen que enviaste se utiliza como fondo de las cuatro páginas.
+
+## Cómo abrir
+1. Descomprime el ZIP.
+2. Abre `index.html` en Chrome, Edge, Firefox o Safari.
+3. Para probar la música, pulsa **Activar música** (los navegadores requieren interacción antes de reproducir audio).
+
+## Personalización rápida
+Abre `index.html` y reemplaza:
+- `Valentina`: nombre de la quinceañera.
+- `María Fernanda López` y `Javier Rodríguez`: nombres de los padres.
+- Parroquia, salón y ciudad: datos del evento.
+- El enlace `https://wa.me/51987654321...`: número de WhatsApp para confirmar asistencia, con código de país y sin el signo `+`.
+
+Abre `script.js` y modifica la fecha en `new Date('2027-06-19T19:00:00-05:00')` para actualizar la cuenta regresiva.
+
+Los datos incluidos son de demostración y deben reemplazarse por los datos reales antes de compartir la invitación.
+
+## Funciones
+- Diseño vertical adaptable a móviles, tablets y computadoras.
+- Cuatro páginas con transiciones animadas tipo libro.
+- Avance automático, flechas, indicadores y gestos táctiles.
+- Brillos flotantes y detalles ornamentales.
+- Música ambiental original sintetizada en el navegador (sin archivos externos).
+- Cuenta regresiva y botón de confirmación por WhatsApp.
+- Respeta la preferencia del dispositivo por reducir movimiento.

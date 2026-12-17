@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5dfe2">
+  <meta name="description" content="Invitación digital de quince años de Valentina.">
+  <title>Mis XV Años | Valentina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-glow"></div>
+  <div class="sparkle-layer" aria-hidden="true"></div>
+  <main class="stage">
+    <header class="topline">
+      <span>UNA NOCHE MÁGICA</span>
+      <span class="topline-dot">✦</span>
+      <span>MIS QUINCE AÑOS</span>
+    </header>
+
+    <section class="book-shell" aria-label="Invitación de quince años">
+      <div class="book" id="book">
+        <article class="page page-cover active" data-page="0">
+          <div class="page-inner cover-inner">
+            <div class="eyebrow">CON LA BENDICIÓN DE DIOS Y DE MIS PADRES</div>
+            <div class="tiny-crown">♛</div>
+            <p class="script intro">Una noche para soñar</p>
+            <h1 class="hero-name">Valentina</h1>
+            <div class="ornament"><span></span> ✧ <span></span></div>
+            <p class="age">MIS <strong>XV</strong> AÑOS</p>
+            <p class="cover-copy">Hay momentos que se guardan en el corazón<br>para convertirse en recuerdos eternos.</p>
+            <button class="open-invite" id="openInvite">ABRIR MI INVITACIÓN <span>✦</span></button>
+            <div class="cover-foot">DESLIZA O UTILIZA LAS FLECHAS PARA CONTINUAR</div>
+          </div>
+        </article>
+
+        <article class="page" data-page="1">
+          <div class="page-inner">
+            <div class="section-kicker">UN DÍA INOLVIDABLE</div>
+            <h2 class="script page-title">Con mucha ilusión…</h2>
+            <div class="ornament"><span></span> ❀ <span></span></div>
+            <p class="body-copy">Hoy comienza un capítulo maravilloso de mi vida y quiero compartirlo con las personas que hacen especiales mis días.</p>
+            <p class="body-copy">Mis padres</p>
+            <div class="parents">
+              <span>María Fernanda López</span>
+              <i>&</i>
+              <span>Javier Rodríguez</span>
+            </div>
+            <p class="body-copy">tienen el honor de invitarte a celebrar mis</p>
+            <div class="big-xv">XV</div>
+            <p class="body-copy">Acompáñame a vivir una noche llena de magia, alegría y momentos inolvidables.</p>
+            <div class="page-number">02</div>
+          </div>
+        </article>
+
+        <article class="page" data-page="2">
+          <div class="page-inner details-inner">
+            <div class="section-kicker">RESERVA ESTA FECHA</div>
+            <h2 class="script page-title">La celebración</h2>
+            <div class="date-card">
+              <span class="weekday">SÁBADO</span>
+              <strong class="day">19</strong>
+              <span class="month">JUNIO · 2027</span>
+              <span class="date-line"></span>
+              <span class="time">7:00 P. M.</span>
+            </div>
+            <div class="detail-block">
+              <span class="detail-icon">✧</span>
+              <h3>CEREMONIA</h3>
+              <p>Parroquia Nuestra Señora de la Paz</p>
+              <small>6:00 p. m. · Puerto Maldonado</small>
+            </div>
+            <div class="detail-block">
+              <span class="detail-icon">✧</span>
+              <h3>RECEPCIÓN</h3>
+              <p>Salón Jardines de Cristal</p>
+              <small>7:00 p. m. · Puerto Maldonado</small>
+            </div>
+            <p class="note">Tu presencia será el mejor regalo.</p>
+            <div class="page-number">03</div>
+          </div>
+        </article>
+
+        <article class="page" data-page="3">
+          <div class="page-inner final-inner">
+            <div class="section-kicker">UNA NOCHE PARA RECORDAR</div>
+            <h2 class="script page-title">¡Te espero!</h2>
+            <div class="ornament"><span></span> ✧ <span></span></div>
+            <p class="body-copy">Ven con tu mejor sonrisa y prepárate para celebrar conmigo esta noche tan especial.</p>
+            <div class="countdown-wrap">
+              <span class="countdown-label">FALTAN PARA MI GRAN DÍA</span>
+              <div class="countdown" id="countdown">
+                <div><strong id="days">000</strong><small>DÍAS</small></div>
+                <div><strong id="hours">00</strong><small>HORAS</small></div>
+                <div><strong id="minutes">00</strong><small>MIN</small></div>
+                <div><strong id="seconds">00</strong><small>SEG</small></div>
+              </div>
+            </div>
+            <a class="rsvp" id="rsvp" href="https://wa.me/51987654321?text=Hola%2C%20confirmo%20mi%20asistencia%20a%20los%20XV%20de%20Valentina." target="_blank" rel="noopener">CONFIRMAR ASISTENCIA <span>↗</span></a>
+            <p class="dress-code">VESTIMENTA: ELEGANTE · TONOS ROSA Y DORADO</p>
+            <p class="script signature">Con cariño, Valentina</p>
+            <div class="page-number">04</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <nav class="controls" aria-label="Controles de la invitación">
+      <button class="nav-btn" id="prevBtn" aria-label="Página anterior">‹</button>
+      <div class="page-indicators" id="indicators">
+        <button class="dot current" data-go="0" aria-label="Ir a portada"></button>
+        <button class="dot" data-go="1" aria-label="Ir a presentación"></button>
+        <button class="dot" data-go="2" aria-label="Ir a detalles"></button>
+        <button class="dot" data-go="3" aria-label="Ir a confirmación"></button>
+      </div>
+      <button class="nav-btn" id="nextBtn" aria-label="Página siguiente">›</button>
+    </nav>
+    <div class="utility">
+      <button id="musicBtn" class="utility-btn"><span class="music-icon">♫</span> ACTIVAR MÚSICA</button>
+      <span class="hint">TAMBIÉN PUEDES USAR ← →</span>
+    </div>
+    <footer>DISEÑADO CON AMOR <span>✦</span> UNA INVITACIÓN PARA SIEMPRE</footer>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
